@@ -1,0 +1,15 @@
+ h1{
+            color:blue;
+            background-color:pink;
+           }
+           p{
+            color:red;
+            background-color:black;
+           }
+           button{
+            color:gold;
+            background-color:black;
+           }
+           h2{
+            color:rgb(0,255,0);
+           }
