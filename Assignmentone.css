@@ -1,0 +1,38 @@
+p{
+      color:yellow;
+      text-align:center;
+       background-color:black;
+       line-height:30px;
+}
+h1{
+      text-align:center;
+      color:red;
+      font-family:Georgia;
+      background-color:skyblue;
+      
+}
+a{
+      color:rgb(0,255,0);
+      text-decoration:none;
+}
+h3{
+      text-align:center;
+      color:black;
+       background-color:red;
+}
+button{
+      background-color:black;
+      color:red;
+}
+textarea{
+      color:black;
+      background-color:yellow ;
+}
+span{
+      text-decoration: underline;
+      font-weight:900;
+      color:red;
+}
+h5{
+      background-color:green;
+}
